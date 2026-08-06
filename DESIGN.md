@@ -1,111 +1,75 @@
-DESIGN.md
+# DESIGN.md
 
-Anti-Slop: Frontend DON'Ts
+## Anti-Slop: Frontend Don'ts
 
-What not to do when designing a UI or page.
+Use this guide as a filter when designing a UI or page.
 
-This is a filter, not a style. It never prescribes a look.
+It does not prescribe a specific visual style.
 
-Stacking several of the patterns below is what makes a design read as AI-made on sight.
+Several of the patterns below, when combined, can make a product look generic or obviously AI-generated.
 
-These are defaults, not overrides. If the user, product requirements, or another design system asks for something specific, follow that direction instead.
+These rules are defaults, not overrides.
 
-Do not default to purple, indigo, or violet accents.
+Follow the user's requirements, the product's brand, and the existing design system when they provide more specific direction.
 
-Do not use a purple-to-blue hero gradient as the default visual identity.
+### Avoid
 
-Do not use bg-clip-text gradient headline text.
+- Purple, indigo, or violet as the default accent color.
+- Purple-to-blue gradients as the default hero treatment.
+- Gradient headline text created with `bg-clip-text`.
+- Cream (`#faf8f4`) as the default whole-page background.
+- Aurora blobs, colored glows, or identical glowing shadows on every card.
+- Using Inter, Geist, Space Grotesk, Instrument Serif, Roboto, or Arial as the entire visual identity.
+- Using `gray-400` or `gray-500` for all body text.
+- Using one font size and weight throughout the page without clear hierarchy.
+- Adding tracked, all-caps micro-kickers above every section.
+- Defaulting to a centered hero with an eyebrow pill, headline, and two calls to action.
+- Repeating identical three-card feature grids with Lucide icons inside rounded squares.
+- Oversized, vague headlines that communicate little.
+- Using Bento grids for every section.
+- Repeating the same eyebrow, headline, and three-card layout back to back.
+- Applying `rounded-2xl`, or one identical border radius, to every element.
+- Adding glassmorphism, blur, borders, and shadows to every surface.
+- Applying `hover:scale-105` to every card.
+- Using emoji as feature icons.
+- Using left-border accent cards, colored borders on rounded elements, or cards nested inside cards by default.
+- Fading or sliding every element into view while scrolling.
+- Adding motion that ignores `prefers-reduced-motion`.
+- Adding scribbly or hand-drawn SVG mascots without a clear purpose.
 
-Do not use cream (#faf8f4) as the default whole-page background.
+## Use When Designing
 
-Do not add aurora blobs, glowing colored shadows, or the same glow to every card.
+Consider the following when they improve the product experience:
 
-Do not rely on Inter everywhere, or use Geist, Space Grotesk, Instrument Serif, Roboto, or Arial as the only source of visual identity.
+- Motion graphics
+- Smooth animations
+- Advanced transitions
+- Micro-interactions
+- Scroll-based effects
+- Dynamic layouts
+- Apple-style visual experiences
+- Excellent UX and UI design
+- Fully responsive and mobile-optimized experiences
 
-Do not use gray-400 or gray-500 for all body text.
+Use motion and visual complexity only when they improve clarity, feedback, orientation, usability, or comprehension.
 
-Do not use one font weight and one font size throughout the page. Create a clear hierarchy.
+Respect accessibility requirements, `prefers-reduced-motion`, device performance, and touch interaction.
 
-Do not place tracked, all-caps micro-kickers above every section.
+## Design Direction
 
-Do not default to a centered hero with an eyebrow pill, headline, and two CTAs.
+- Start from the product, audience, content, and brand instead of a generic landing-page template.
+- Use layout, typography, spacing, color, imagery, and motion with clear intent.
+- Create hierarchy through contrast and composition, not decoration alone.
+- Vary section structures when the content requires it.
+- Prefer a few strong visual decisions over many weak effects.
+- Keep repeated patterns consistent without making every section identical.
+- Use animation only when it improves feedback, orientation, or comprehension.
+- Check responsive behavior, accessibility, loading states, empty states, and error states.
+- Follow the existing design system when one is present.
+- When no design system exists, establish a small and coherent set of reusable tokens and components before expanding the interface.
 
-Do not default to an identical three-card feature grid with Lucide icons inside rounded squares.
+## Design Skills
 
-Do not use oversized, vague headlines that say little.
+Use the relevant design and animation skills from the following repository:
 
-Do not use Bento grids for everything.
-
-Do not repeat the same eyebrow, headline, and three-card section pattern back to back.
-
-Do not apply rounded-2xl, or one identical border radius, to every element.
-
-Do not add glassmorphism blur, borders, and shadows to every surface.
-
-Do not apply hover:scale-105 lift effects to every card.
-
-Do not use emoji as feature icons.
-
-Do not use left-border accent cards, colored borders on rounded elements, or cards nested inside cards by default.
-
-Do not fade or slide every element into view on scroll.
-
-Do not add motion that ignores prefers-reduced-motion.
-
-Do not add scribbly, hand-drawn SVG mascots without a clear purpose.
-
-Experiences to Consider
-
-Use this list when designing:
-
-Motion graphics.
-
-Smooth animations.
-
-Advanced transitions.
-
-Micro-interactions.
-
-Scroll-based effects.
-
-Dynamic layouts.
-
-Apple-style visual experiences.
-
-Excellent UX and UI design.
-
-Fully responsive and mobile-optimized experiences.
-
-Use these features only when they improve clarity, feedback, orientation, usability, or the product experience.
-
-Do not add motion or visual complexity only for decoration.
-
-Respect prefers-reduced-motion, accessibility requirements, device performance, and touch interaction.
-
-Design Skills
-
-Use the relevant design and animation skills from:
-
-https://github.com/emilkowalski/skills/tree/main/skills
-
-Design Direction
-
-Start from the product, audience, content, and brand instead of a default landing-page template.
-
-Use layout, typography, spacing, color, imagery, and motion with clear intent.
-
-Create hierarchy through contrast and composition, not decoration alone.
-
-Vary section structure when the content requires it.
-
-Prefer a few strong visual decisions over many weak effects.
-
-Keep repeated patterns consistent, but avoid making every section identical.
-
-Use animation only when it improves feedback, orientation, or comprehension.
-
-Check responsive behavior, accessibility, loading states, empty states, and error states.
-
-Follow the existing design system when one is present.
-
-When no design system exists, establish a small, coherent set of reusable tokens and components before expanding the interface.
+- [Emil Kowalski's Skills](https://github.com/emilkowalski/skills/tree/main/skills)
