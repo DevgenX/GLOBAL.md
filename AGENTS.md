@@ -1,4 +1,4 @@
- CLAUDE.md
+# CLAUDE.md
 
 Use these rules for all coding tasks.
 Project-specific instructions override this file.
