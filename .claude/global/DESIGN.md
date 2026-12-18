@@ -160,6 +160,23 @@ For a major or uncertain UI decision:
 - Integrate only the selected direction.
 - Remove temporary prototype code after selection unless asked to keep it.
 
+## Usability Heuristics
+
+Check every screen and flow against Nielsen's 10 usability heuristics before calling it done. When something feels "off", name the heuristic and say what the user meets. The line in quotes is the kind of feedback to give or act on.
+
+1. **Visibility of system status.** Every press, load and save shows a response right away. "When a user presses there is no feedback to let them know something is happening."
+2. **Match between the system and the real world.** Use the words users use, not internal or technical names. "The language is very technical and isn't what real users would use."
+3. **User control and freedom.** Offer undo, cancel and back, especially after something that costs the user. "After completing the action, the user should be able to undo that action."
+4. **Consistency and standards.** The same job looks and works the same on every page, and follows platform conventions. "The design on this page is totally different to the design on the other page, so it's harder for the user to understand it."
+5. **Error prevention.** Stop the mistake before it happens: disable what cannot work, confirm what cannot be undone, use sensible limits. "We let the user make a mistake here but it's better if we helped them avoid it altogether."
+6. **Recognition rather than recall.** Show options, good defaults and previous choices instead of making users remember them. "The user has to remember or think here, let's show them good defaults, previous data, a starting point or a list."
+7. **Flexibility and efficiency of use.** Never lock users into one path. Give shortcuts to frequent users and a way back to everyone. "The user is locked into a flow here, what if they want to go back?"
+8. **Aesthetic and minimalist design.** Each screen serves one core task. Cut or hide what does not help with it. This is the most common problem. "There is too much on this page, narrow down and focus on the core user task."
+9. **Help users recognize, diagnose and recover from errors.** Error messages say in plain words what went wrong and what to do next. "The error messages aren't clear and the user doesn't know how to recover."
+10. **Help and documentation.** A user who is stuck can find help from where they are. "What does the user do if they get stuck? Where do they go?"
+
+In a review, report each problem with the heuristic number, the screen, what the user meets and the fix.
+
 ## Definition of Done
 
 A design task is complete when:
@@ -170,6 +187,7 @@ A design task is complete when:
 - Keyboard, touch, pointer, and reduced-motion behavior are handled.
 - Loading, empty, error, and long-content states are considered.
 - Motion has a clear purpose and does not obstruct use.
+- The screen or flow has been checked against the 10 usability heuristics, and any problem found is fixed or reported.
 - The affected screen has been checked in the actual application.
 - No avoidable console errors, layout shifts, overflow, or interaction traps remain.
 
